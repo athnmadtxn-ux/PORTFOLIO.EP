@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PORTFOLIO</title>
+    <link rel="stylesheet" href="/src/index.css" />
+  </head>
+
+  <!-- overflow-x-hidden prevents horizontal scrolling on small phone screens -->
+  <body class="bg-purple-900 min-h-screen text-purple-200 overflow-x-hidden">
+
+    <!-- =====================================================================
+         STICKY HEADER & NAVIGATION BAR
+         - Stays pinned to the top while scrolling (sticky top-0 z-50).
+         -->
+    <header id="header" class="sticky top-0 z-50 w-full bg-purple-900 px-4 py-4">
+      <nav class="relative max-w-6xl mx-auto flex flex-col md:flex-row md:justify-between md:items-center">
+        
+        <!-- LOGO: Centered on mobile (text-center), Left-aligned on desktop (md:text-left) -->
+        <div class="w-full md:w-auto text-center md:text-left">
+          <a href="#home" class="inline-block text-slate-50 text-6xl sm:text-8xl font-bold tracking-wide leading-none">
+            SNEHA
+          </a>
+        </div>
+
+        <!-- MOBILE HAMBURGER BUTTON: Visible only below 'md' breakpoint, pinned to top-right -->
+        <button 
+          id="menu-btn" 
+          aria-label="Toggle Menu" 
+          class="md:hidden absolute right-0 top-1 text-3xl text-slate-50 p-2 focus:outline-none">
+          ☰
+        </button>
+
+        <!-- DESKTOP HORIZONTAL NAVBAR: Hidden on mobile, flex row on 'md' and larger -->
+        <ul class="nav-links hidden md:flex items-center gap-4 lg:gap-6 font-semibold text-xs lg:text-sm text-fuchsia-200 whitespace-nowrap">
+          <li><a href="#home" class="hover:text-white transition-colors">HOME</a></li>
+          <li><a href="#about" class="hover:text-white transition-colors">ABOUT</a></li>
+          <li><a href="#skills" class="hover:text-white transition-colors">SKILLS</a></li>
+          <li><a href="#projects" class="hover:text-white transition-colors">PROJECTS</a></li>
+          <li><a href="#education" class="hover:text-white transition-colors">EDUCATION</a></li>
+          <li><a href="#experience" class="hover:text-white transition-colors">EXPERIENCE</a></li>
+          <li><a href="#contact" class="hover:text-white transition-colors">CONTACT ME</a></li>
+        </ul>
+
+        <!-- MOBILE DROPDOWN MENU -->
+        <ul id="mobile-menu" class="hidden flex-col items-center gap-4 pt-4 pb-2 md:hidden text-sm font-semibold text-fuchsia-200 w-full">
+          <li><a href="#home" class="hover:text-white">HOME</a></li>
+          <li><a href="#about" class="hover:text-white">ABOUT</a></li>
+          <li><a href="#skills" class="hover:text-white">SKILLS</a></li>
+          <li><a href="#projects" class="hover:text-white">PROJECTS</a></li>
+          <li><a href="#education" class="hover:text-white">EDUCATION</a></li>
+          <li><a href="#experience" class="hover:text-white">EXPERIENCE</a></li>
+          <li><a href="#contact" class="hover:text-white">CONTACT ME</a></li>
+        </ul>
+
+      </nav>
+    </header>
+
+    <main class="max-w-3xl mx-auto py-10 px-6 flex flex-col items-center gap-16">
+
+      <section id="home" class="scroll-mt-32 w-full flex flex-col items-center text-center gap-4">
+        <h1 class="text-3xl font-bold text-slate-50">Hi, I'm SNEHA</h1>
+        
+        <p class="max-w-2xl leading-relaxed">
+          I was born on 2008-04-07 (<script>document.write(new Date().getFullYear() - 2008);</script> years old).<br />
+          I'm pursuing Bachelors in Computer Application (BCA) at Karimganj College, Sribhumi, Assam.
+        </p>
+
+        <p class="max-w-2xl leading-relaxed">
+          Building clean, interactive web experiences and aesthetic UI designs. I've always been curious about tech, and spending time with it always feels exciting to me. My love for aesthetics and things that are personally or universally functional, while being visually appealing, has always been my approach to UI/UX Design and Web Development.
+        </p>
+
+        <div class="flex flex-wrap justify-center items-center gap-6 pt-2">
+          <a href="#projects" class="text-blue-300 font-bold transition-transform hover:scale-105">Projects</a>
+          <a href="#contact" class="text-blue-300 font-bold transition-transform hover:scale-105">Contact Me</a>
+        </div>
+      </section>
+
+      <section id="about" class="scroll-mt-32 w-full flex flex-col items-center text-center gap-4">
+        <h2 class="font-bold text-3xl text-slate-50">About Me</h2>
+        
+        <p class="max-w-2xl leading-relaxed">
+          I am SNEHA, a passionate Computer Application student currently studying at Karimganj College in Sribhumi, Assam. I enjoy learning how websites work, exploring the fascinating technologies behind the software we use, and turning ideas into functional, user-friendly, and aesthetically pleasing applications.
+        </p>
+
+        <p class="max-w-2xl leading-relaxed">
+          I've always been curious about tech and other fields like Philosophy, Psychology, Literature, Music, Business, Marketing, Art, and many more. As a philomath, I love exploring and learning new things, which impels me to connect one idea with another, find relationships between them, or create something new by combining them.
+        </p>
+      </section>
+
+      <section id="skills" class="scroll-mt-32 w-full flex flex-col items-center text-center gap-6">
+        <h2 class="font-bold text-3xl text-slate-50">Skills</h2>
+        
+        <div class="w-full">
+          <h3 class="font-bold font-sans mb-3 text-slate-100">Core Languages</h3>
+          <div class="flex flex-wrap justify-center gap-3">
+            <button class="h-10 px-5 bg-purple-950 text-cyan-100 rounded-md font-bold transition-transform hover:scale-105">C</button>
+            <button class="h-10 px-5 bg-purple-950 text-cyan-100 rounded-md font-bold transition-transform hover:scale-105">HTML</button>
+            <button class="h-10 px-5 bg-purple-950 text-cyan-100 rounded-md font-bold transition-transform hover:scale-105">CSS</button>
+            <button class="h-10 px-5 bg-purple-950 text-cyan-100 rounded-md font-bold transition-transform hover:scale-105">JavaScript</button>
+          </div>
+        </div>
+
+    
+        <div class="w-full">
+          <h3 class="font-bold font-sans mb-3 text-slate-100">Frameworks & Libraries</h3>
+          <div class="flex flex-wrap justify-center gap-3">
+            <button class="h-10 px-5 bg-purple-950 text-cyan-100 rounded-md font-bold transition-transform hover:scale-105">TailwindCSS</button>
+            <button class="h-10 px-5 bg-purple-950 text-cyan-100 rounded-md font-bold transition-transform hover:scale-105">React</button>
+            <button class="h-10 px-5 bg-purple-950 text-cyan-100 rounded-md font-bold transition-transform hover:scale-105">Node.js</button>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="scroll-mt-32 w-full flex flex-col items-center text-center gap-6">
+        <h2 class="font-bold text-3xl text-slate-50">Projects</h2>
+        
+        <article class="flex flex-col items-center text-center gap-4">
+          <span class="flex justify-center items-center h-8 px-4 text-indigo-950 font-bold font-mono rounded-md bg-emerald-50">
+            UNI.CURATOR
+          </span>
+          
+          <p class="max-w-2xl leading-relaxed">
+            A simple cute-themed calculator built using simple JavaScript functions to test basic JavaScript concepts. It also uses HTML for layout and CSS for styling.
+          </p>
+          
+          <div class="flex justify-center gap-3 text-amber-100 font-bold font-sans">
+            <a href="https://athnmadtxn-ux.github.io/UNI.CURATOR/" target="_blank" class="hover:underline">View Project</a>
+            <span>⋆˚࿔</span>
+            <a href="https://github.com/athnmadtxn-ux/UNI.CURATOR" target="_blank" class="hover:underline">GitHub Code</a>
+          </div>
+        </article>
+      </section>
+
+      <!-- 5. EDUCATION SECTION: Same structure as before, now centered in the middle -->
+      <section id="education" class="scroll-mt-32 w-full flex flex-col items-center text-center gap-4">
+        <h2 class="font-bold text-3xl text-slate-50">Education</h2>
+        
+        <div class="flex flex-col items-center gap-4">
+          <div>
+            <h3 class="font-bold text-slate-100">Higher Secondary (HS)</h3>
+            <p><strong>MMM.C GIRLS' HS School</strong> — Sribhumi, Assam</p>
+          </div>
+          
+          <div>
+            <h3 class="font-bold text-slate-100">Bachelors in Computer Application (BCA)</h3>
+            <p><strong>Karimganj College</strong> — Sribhumi, Assam (Currently a Student)</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. EXPERIENCE SECTION: Centered subheading and paragraph matching Projects style -->
+      <section id="experience" class="scroll-mt-32 w-full flex flex-col items-center text-center gap-4">
+        <h2 class="font-bold text-3xl text-slate-50">Experience</h2>
+        
+        <div class="flex flex-col items-center gap-3">
+          <h3 class="font-semibold font-serif text-lg text-slate-100">
+            Academic & Personal Web Development with Creativity
+          </h3>
+          
+          <p class="max-w-2xl leading-relaxed">
+            Developing responsive web interfaces and practicing DOM manipulation with JavaScript while building full-stack fundamentals using Node.js and React. Having learned the C programming language as well, I am now combining it with web development to create something new, unique, functional, and aesthetically pleasing.
+          </p>
+        </div>
+      </section>
+
+      <!-- 7. CONTACT SECTION: Centered call-to-action and social profile links -->
+      <section id="contact" class="scroll-mt-32 w-full flex flex-col items-center text-center gap-3">
+        <h2 class="font-bold text-3xl text-slate-50">Contact Me</h2>
+        <p class="max-w-2xl">Feel free to reach out for collaborations or projects</p>
+        
+        <div class="flex mt-2 gap-6 justify-center items-center">
+          <a class="font-extrabold font-serif hover:underline" href="https://github.com/athnmadtxn-ux" target="_blank">GitHub</a>
+          <a class="font-extrabold font-serif hover:underline" href="https://www.linkedin.com/in/enna-sneha-684535459/" target="_blank">LinkedIn</a>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="text-center py-6 text-sm text-purple-300">
+      <p>&copy; 2026 SNEHA. All rights reserved.</p>
+    </footer>
+
+    <div id="root"></div>
+    <script type="module" src="/src/flow.js"></script>
+  </body>
+</html>
